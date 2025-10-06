@@ -4,6 +4,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Overflow.AppHost", "Overflo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Overflow.ServiceDefaults", "Overflow.ServiceDefaults\Overflow.ServiceDefaults.csproj", "{2F750A40-2871-4430-B63B-3C45BCF48294}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "services", "services", "{247465FB-A415-48CC-8D99-DDE03C808086}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuestionService", "QuestionService\QuestionService.csproj", "{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +22,12 @@ Global
 		{2F750A40-2871-4430-B63B-3C45BCF48294}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2F750A40-2871-4430-B63B-3C45BCF48294}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2F750A40-2871-4430-B63B-3C45BCF48294}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C} = {247465FB-A415-48CC-8D99-DDE03C808086}
 	EndGlobalSection
 EndGlobal
