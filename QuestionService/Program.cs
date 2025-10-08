@@ -1,7 +1,11 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
+using OpenTelemetry.Resources;
+using OpenTelemetry.Trace;
 using QuestionService.Data;
 using QuestionService.Models;
+using Wolverine;
+using Wolverine.RabbitMQ;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,8 +19,20 @@ builder.Services.AddAuthentication()
     {
         options.RequireHttpsMetadata = false;
         options.Audience = "overflow"; 
-    });    
+    });   
+
 builder.AddNpgsqlDbContext<QuestionDbContext>("questionDb");
+builder.Services.AddOpenTelemetry().WithTracing(traceProviderBuilder =>
+{
+    traceProviderBuilder.SetResourceBuilder(ResourceBuilder.CreateDefault()
+            .AddService(builder.Environment.ApplicationName))
+        .AddSource("Wolverine");
+});
+builder.Host.UseWolverine(opts =>
+{
+    opts.UseRabbitMqUsingNamedConnection("messaging").AutoProvision();
+    opts.PublishAllMessages().ToRabbitExchange("questions");
+});
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
@@ -35,7 +51,7 @@ using var scope = app.Services.CreateScope();
 var services = scope.ServiceProvider;
 try
 {
-var context = services.GetRequiredService<QuestionDbContext>();
+  var context = services.GetRequiredService<QuestionDbContext>();
 await context.Database.MigrateAsync();
 }
 catch (Exception e)
