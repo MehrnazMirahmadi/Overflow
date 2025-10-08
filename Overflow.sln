@@ -8,6 +8,12 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "services", "services", "{24
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuestionService", "QuestionService\QuestionService.csproj", "{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchService", "SearchService\SearchService.csproj", "{3627E798-A9DF-45B3-9EA3-54AECF5FED06}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "common", "common", "{B5ABB7D1-4940-4535-AA2B-1C16933C6172}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contract", "Contract\Contract.csproj", "{102A5FDE-01B3-4659-8D1B-FB6C0AEC934E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,8 +32,18 @@ Global
 		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3627E798-A9DF-45B3-9EA3-54AECF5FED06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3627E798-A9DF-45B3-9EA3-54AECF5FED06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3627E798-A9DF-45B3-9EA3-54AECF5FED06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3627E798-A9DF-45B3-9EA3-54AECF5FED06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{102A5FDE-01B3-4659-8D1B-FB6C0AEC934E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{102A5FDE-01B3-4659-8D1B-FB6C0AEC934E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{102A5FDE-01B3-4659-8D1B-FB6C0AEC934E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{102A5FDE-01B3-4659-8D1B-FB6C0AEC934E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{F77D57CA-E3E4-4A7B-B5A4-209AF9FA162C} = {247465FB-A415-48CC-8D99-DDE03C808086}
+		{3627E798-A9DF-45B3-9EA3-54AECF5FED06} = {247465FB-A415-48CC-8D99-DDE03C808086}
+		{102A5FDE-01B3-4659-8D1B-FB6C0AEC934E} = {B5ABB7D1-4940-4535-AA2B-1C16933C6172}
 	EndGlobalSection
 EndGlobal
