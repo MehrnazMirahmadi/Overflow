@@ -12,10 +12,11 @@ public class SearchQuestion
     public required string Content { get; set; }
     [JsonPropertyName("tags")]
     public string[] Tags { get; set; } = [];
-    [JsonPropertyName("createdAt")]
-    public long CreatedAt { get; set; }
+
+    [JsonPropertyName("createdAt")] public long CreatedAt { get; set; }
     [JsonPropertyName("hasAccepted")]
     public bool HasAcceptedAnswer{get; set;}
     [JsonPropertyName("answerCount")]
     public int AnswerCount { get; set; }
+    public bool HasAcceptedAnswered { get; set; }
 }

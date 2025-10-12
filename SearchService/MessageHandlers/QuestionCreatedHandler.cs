@@ -16,7 +16,8 @@ public class QuestionCreatedHandler(ITypesenseClient client)
             Title = message.Title,
             Content = StripHtml(message.Content),
             CreatedAt = created,
-            Tags = message.Tags.ToArray()
+            Tags = message.Tags.ToArray(),
+            HasAcceptedAnswered = false
         };
         await client.CreateDocument("questions", doc);
         Console.WriteLine($"Created question with id : {message.QuestionId}");

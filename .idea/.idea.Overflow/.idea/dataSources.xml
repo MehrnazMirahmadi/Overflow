@@ -8,5 +8,12 @@
       <jdbc-url>jdbc:postgresql://localhost:5432/questionDb?password=z8qA4Wj%7EFVJG0%28cN%7ECT%2BAf&amp;user=postgres</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
+    <data-source source="LOCAL" name="questionDb" uuid="47ea3a39-febc-498f-aae4-1b6facf17de2">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.postgresql.Driver</jdbc-driver>
+      <jdbc-url>jdbc:postgresql://localhost:51376/questionDb?password=z8qA4Wj%7EFVJG0%28cN%7ECT%2BAf&amp;user=postgres</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
   </component>
 </project>
