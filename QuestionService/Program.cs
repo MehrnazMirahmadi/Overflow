@@ -21,7 +21,8 @@ builder.Services.AddAuthentication()
     .AddKeycloakJwtBearer(serviceName: "keycloak" , realm:"overflow",options =>
     {
         options.RequireHttpsMetadata = false;
-        options.Audience = "overflow"; 
+         options.Audience = "overflow";
+        //options.Audience = "postman"; 
     });   
 
 builder.AddNpgsqlDbContext<QuestionDbContext>("questionDb");

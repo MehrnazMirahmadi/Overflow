@@ -1,7 +1,10 @@
 var builder = DistributedApplication.CreateBuilder(args);
+/*var keycloak = builder.AddKeycloak("keycloak", 6001)
+    .WithBindMount("Keycloak/realm-export.json", "/opt/keycloak/data/import/realm-export.json")
+    .WithEnvironment("KEYCLOAK_IMPORT", "/opt/keycloak/data/import/realm-export.json")
+    .WithDataVolume("keycloak-data");*/
 var keycloak = builder.AddKeycloak("keycloak", 6001)
-    .WithDataVolume("keycloak-data")
-    .WithEnvironment("KEYCLOAK_IMPORT", "/opt/keycloak/data/import");
+    .WithDataVolume("keyclock-data");
 var postgres = builder.AddPostgres("postgres", port: 5432)
     .WithDataVolume("postgres-data")
     .WithPgAdmin();

@@ -8,11 +8,25 @@
       <jdbc-url>jdbc:postgresql://localhost:5432/questionDb?password=z8qA4Wj%7EFVJG0%28cN%7ECT%2BAf&amp;user=postgres</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
-    <data-source source="LOCAL" name="questionDb" uuid="47ea3a39-febc-498f-aae4-1b6facf17de2">
+    <data-source source="LOCAL" name="questionDb" uuid="d3e3e04f-45d5-47bf-b91f-d6781ae9d29d">
       <driver-ref>postgresql</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>org.postgresql.Driver</jdbc-driver>
-      <jdbc-url>jdbc:postgresql://localhost:51376/questionDb?password=z8qA4Wj%7EFVJG0%28cN%7ECT%2BAf&amp;user=postgres</jdbc-url>
+      <jdbc-url>jdbc:postgresql://localhost:51397/questionDb?password=z8qA4Wj%7EFVJG0%28cN%7ECT%2BAf&amp;user=postgres</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="questionDb" uuid="f5a9f1f3-913c-4b5c-9ac2-72034e253327">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.postgresql.Driver</jdbc-driver>
+      <jdbc-url>jdbc:postgresql://localhost:56938/questionDb?password=z8qA4Wj%7EFVJG0%28cN%7ECT%2BAf&amp;user=postgres</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="questionDb" uuid="bccb2596-34da-41d5-9488-8ae6b26801a5">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.postgresql.Driver</jdbc-driver>
+      <jdbc-url>jdbc:postgresql://localhost:58347/questionDb?password=z8qA4Wj%7EFVJG0%28cN%7ECT%2BAf&amp;user=postgres</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
   </component>
